@@ -1,0 +1,23 @@
+{
+  "name": "zeta-tmlanguage",
+  "version": "0.1.0",
+  "description": "TextMate grammar for the Zeta programming language",
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "zeta",
+        "aliases": ["Zeta", "zeta"],
+        "extensions": [".z", ".zeta"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "zeta",
+        "scopeName": "source.zeta",
+        "path": "./syntaxes/zeta.tmLanguage.json"
+      }
+    ]
+  }
+}
